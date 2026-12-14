@@ -2,6 +2,9 @@
 Changelog for package tobas_random_axis_tilt_multi_controller
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.16.11 (2026-12-14)
+--------------------
+
 2.16.10 (2026-11-21)
 --------------------
 * add: Limit tilt controller angular acceleration
