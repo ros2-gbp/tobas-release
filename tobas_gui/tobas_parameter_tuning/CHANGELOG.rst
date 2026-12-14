@@ -2,6 +2,9 @@
 Changelog for package tobas_parameter_tuning
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.16.11 (2026-12-14)
+--------------------
+
 2.16.10 (2026-11-21)
 --------------------
 * Merge branch 'feature/refine-gui-layout' into jazzy
