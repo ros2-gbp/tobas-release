@@ -1,2 +1,0 @@
-# Add access point
-SUBSYSTEM=="ieee80211", ACTION=="add", KERNEL=="phy0", RUN+="/sbin/iw phy phy0 interface add ap0 type __ap"
