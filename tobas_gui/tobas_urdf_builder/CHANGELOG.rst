@@ -2,6 +2,9 @@
 Changelog for package tobas_urdf_builder
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.16.11 (2026-12-14)
+--------------------
+
 2.16.10 (2026-11-21)
 --------------------
 * modify: Backport adaptive GUI layouts to Jazzy
